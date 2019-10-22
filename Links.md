@@ -5,3 +5,5 @@
 [Scale, Standardize, or Normalize with Scikit-Learn](https://towardsdatascience.com/scale-standardize-or-normalize-with-scikit-learn-6ccc7d176a02)
 
 [Indexing Best Practices in Pandas.series](https://towardsdatascience.com/indexing-best-practices-in-pandas-series-e455c7d2417)
+
+[Feature Selection with sklearn and Pandas](https://towardsdatascience.com/feature-selection-with-pandas-e3690ad8504b)
