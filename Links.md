@@ -25,3 +25,10 @@
 [Lesser Known Python Libraries for Data Science](https://medium.com/analytics-vidhya/python-libraries-for-data-science-other-than-pandas-and-numpy-95da30568fad)
 
 [Artificial Intelligence vs. Machine Learning vs. Deep Learning](https://towardsdatascience.com/artificial-intelligence-vs-machine-learning-vs-deep-learning-2210ba8cc4ac)
+
+***
+[Machine learning requires a fundamentally different deployment approach](https://www.oreilly.com/radar/machine-learning-requires-a-fundamentally-different-deployment-approach/)
+
+Artigo traduzido: [Machine Learning Requer Uma Abordagem de Implantação Diferente](http://www.cienciaedados.com/machine-learning-requer-uma-abordagem-de-implantacao-diferente/)
+
+***
