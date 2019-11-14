@@ -1,6 +1,12 @@
-[Boosting, Bagging, and Stacking — Ensemble Methods with sklearn and mlens](https://medium.com/@rrfd/boosting-bagging-and-stacking-ensemble-methods-with-sklearn-and-mlens-a455c0c982de)
-
 [Data Driven Growth with Python](https://towardsdatascience.com/data-driven-growth-with-python-part-1-know-your-metrics-812781e66a5b)
+
+[The Mastery of Pandas - I](https://medium.com/swlh/the-mastery-of-pandas-i-50156db42125)
+
+[The Mastery of Pandas - II](https://medium.com/@jaimezornoza/the-mastery-of-pandas-ii-bc4cf58c04f5)
+
+[Seasonality in Python: additive or multiplicative model?](https://medium.com/@sigmundojr/seasonality-in-python-additive-or-multiplicative-model-d4b9cf1f48a7)
+
+[Boosting, Bagging, and Stacking — Ensemble Methods with sklearn and mlens](https://medium.com/@rrfd/boosting-bagging-and-stacking-ensemble-methods-with-sklearn-and-mlens-a455c0c982de)
 
 [Scale, Standardize, or Normalize with Scikit-Learn](https://towardsdatascience.com/scale-standardize-or-normalize-with-scikit-learn-6ccc7d176a02)
 
