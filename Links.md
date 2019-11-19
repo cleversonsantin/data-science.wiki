@@ -30,6 +30,12 @@
 
 [Pandas tips and tricks](https://towardsdatascience.com/pandas-tips-and-tricks-33bcc8a40bb9)
 
+[How Do I Predict Time Series?](https://medium.com/fintechexplained/forecasting-time-series-explained-5cc773b232b6)
+
+[Analyzing time series data in Pandas](https://towardsdatascience.com/analyzing-time-series-data-in-pandas-be3887fdd621)
+
+[Using machine learning to understand customers behavior](https://towardsdatascience.com/using-machine-learning-to-understand-customers-behavior-f41b567d3a50)
+
 ***
 [Machine learning requires a fundamentally different deployment approach](https://www.oreilly.com/radar/machine-learning-requires-a-fundamentally-different-deployment-approach/)
 
