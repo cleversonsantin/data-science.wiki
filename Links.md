@@ -28,6 +28,8 @@
 
 [Reduce Memory Usage and Make Your Python Code Faster Using Generators](https://towardsdatascience.com/reduce-memory-usage-and-make-your-python-code-faster-using-generators-bd79dbfeb4c)
 
+[Pandas tips and tricks](https://towardsdatascience.com/pandas-tips-and-tricks-33bcc8a40bb9)
+
 ***
 [Machine learning requires a fundamentally different deployment approach](https://www.oreilly.com/radar/machine-learning-requires-a-fundamentally-different-deployment-approach/)
 
