@@ -36,6 +36,8 @@
 
 [Using machine learning to understand customers behavior](https://towardsdatascience.com/using-machine-learning-to-understand-customers-behavior-f41b567d3a50)
 
+[Como criar Dashboards em Python](https://minerandodados.com.br/como-criar-dashboards-em-python/)
+
 ***
 [Machine learning requires a fundamentally different deployment approach](https://www.oreilly.com/radar/machine-learning-requires-a-fundamentally-different-deployment-approach/)
 
