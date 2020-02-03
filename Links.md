@@ -38,6 +38,8 @@
 
 [Como criar Dashboards em Python](https://minerandodados.com.br/como-criar-dashboards-em-python/)
 
+[Exploratory Data Analysis: A Practical Guide and Template for Structured Data](https://towardsdatascience.com/exploratory-data-analysis-eda-a-practical-guide-and-template-for-structured-data-abfbf3ee3bd9)
+
 ***
 [Machine learning requires a fundamentally different deployment approach](https://www.oreilly.com/radar/machine-learning-requires-a-fundamentally-different-deployment-approach/)
 
