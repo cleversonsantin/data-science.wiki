@@ -40,6 +40,46 @@
 
 [Exploratory Data Analysis: A Practical Guide and Template for Structured Data](https://towardsdatascience.com/exploratory-data-analysis-eda-a-practical-guide-and-template-for-structured-data-abfbf3ee3bd9)
 
+[Anomaly detection with time series forecasting](https://towardsdatascience.com/anomaly-detection-with-time-series-forecasting-c34c6d04b24a)
+
+[Customer segmentation using k-means clustering](https://towardsdatascience.com/customer-segmentation-using-k-means-clustering-d33964f238c3)
+
+[Anomaly detection time series](https://towardsdatascience.com/anomaly-detection-time-series-4c661f6f165f)
+[End to end time series analysis and modelling](https://towardsdatascience.com/end-to-end-time-series-analysis-and-modelling-8c34f09a3014)
+
+[Exploratory data analysis on e commerce data](https://towardsdatascience.com/exploratory-data-analysis-on-e-commerce-data-be24c72b32b2)
+
+[Trend, Seasonality, Moving Average, Auto Regressive Model : My Journey to Time Series Data with Interactive Code](https://towardsdatascience.com/trend-seasonality-moving-average-auto-regressive-model-my-journey-to-time-series-data-with-edc4c0c8284b)
+
+[How to estimate the value of your customers the right way](https://medium.com/@josh.temple/how-to-estimate-the-value-of-your-customers-the-right-way-57c63fad093)
+
+[Time Series of Price Anomaly Detection](https://towardsdatascience.com/time-series-of-price-anomaly-detection-13586cd5ff46)
+
+[Predicting Customer Lifetime Value with “Buy ‘Til You Die” probabilistic models in Python](https://towardsdatascience.com/predicting-customer-lifetime-value-with-buy-til-you-die-probabilistic-models-in-python-f5cac78758d9)
+
+[Introduction to exponential Smoothing for Time Series Forecasting using Python](https://uncoolai.com/exponential-smoothing-for-time-series-forecasting/)
+
+[Why and How to Use Pandas with Large Data](https://towardsdatascience.com/why-and-how-to-use-pandas-with-large-data-9594dda2ea4c)
+
+[Linear Algebra Essentials with Numpy](https://towardsdatascience.com/linear-algebra-essentials-with-numpy-part-1-af4a867ac5ca)
+
+[How NOT to write pandas code](https://towardsdatascience.com/how-not-to-write-pandas-code-ef88599c6e8f)
+https://towardsdatascience.com/how-to-analyse-100s-of-gbs-of-data-on-your-laptop-with-python-f83363dda94
+
+[Visualizando Mapas Interativos com Python](https://minerandodados.com.br/visualizando-mapas-interativos-com-python/)
+
+[How to automatically segment customers using purchase data and a few lines of Python](https://towardsdatascience.com/how-to-automatically-segment-customers-using-purchase-data-and-a-few-lines-of-python-36939fb587a4)
+
+[Lidando com Classes Desbalanceadas – Machine Learning](https://minerandodados.com.br/lidando-com-classes-desbalanceadas-machine-learning/)
+
+[The Simple Yet Practical Data Cleaning Codes](https://towardsdatascience.com/the-simple-yet-practical-data-cleaning-codes-ad27c4ce0a38)
+
+[5 Python Tricks You Should Know](https://medium.com/swlh/5-python-tricks-you-should-know-d4a8b32e04db)
+
+[Mastering Date and Time Manipulations with Python and Pandas](https://towardsdatascience.com/mastering-date-and-time-manipulations-with-python-and-pandas-e1cb2db8177a)
+
+[Top 3 New Features in Pandas 1.0](https://towardsdatascience.com/top-3-new-features-in-pandas-1-0-4a92d98a9a8f)
+
 ***
 [Machine learning requires a fundamentally different deployment approach](https://www.oreilly.com/radar/machine-learning-requires-a-fundamentally-different-deployment-approach/)
 
